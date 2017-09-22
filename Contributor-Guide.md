@@ -5,6 +5,7 @@
 
 ## Installing Local DB
 Download the installer from Microsoft.com. Direct link: https://www.microsoft.com/en-us/sql-server/sql-server-editions-express
+During the installation, you can select the Custom Install option and select only the LocalDB option. 
 
 
 
